@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customisation xmlns="urn:customisation.extension.tiplus2.misys.com" version="1.5" sdk="A" snapshot-version="1">
+    <variants>
+        <variant name="HongKong">
+            <description><![CDATA[Hong Kong variations]]></description>
+        </variant>
+    </variants>
+    <extensions>
+        <extension name="Customer">
+            <fields>
+                <field column="NAME" name="NAME_Name" code="AAA">
+                    <description><![CDATA[This is field NAME_Name]]></description>
+                    <dbtype type="DB_CHAR" length="1"/>
+                    <control-type>
+                        <text lines="1"/>
+                    </control-type>
+                </field>
+            </fields>
+            <layouts>
+                <layout name="Default" field-group="Default">
+                </layout>
+            </layouts>
+            <associations>
+            </associations>
+        </extension>
+        <extension name="Event">
+            <repeating-fields>
+                <repeating-field name="Event" table-suffix="EXT" code="AAB" manual-sort="true">
+                    <description><![CDATA[This is field Event]]></description>
+                </repeating-field>
+            </repeating-fields>
+            <layouts>
+                <layout name="Default" field-group="Default">
+                </layout>
+            </layouts>
+            <associations>
+            </associations>
+        </extension>
+        <extension name="EventStep">
+            <associations>
+            </associations>
+        </extension>
+        <extension name="Posting">
+            <fields>
+                <field column="POSTING" name="POSTING_Name" code="AAC">
+                    <description><![CDATA[This is field POSTING_Name]]></description>
+                    <dbtype type="DB_CHAR" length="1"/>
+                </field>
+            </fields>
+            <associations>
+            </associations>
+        </extension>
+        <extension name="TICustomer">
+            <fields>
+                <field column="TICUSTOM" name="TICUSTOM_Name" code="AAD">
+                    <description><![CDATA[This is field TICUSTOM_Name]]></description>
+                    <dbtype type="DB_CHAR" length="1"/>
+                    <control-type>
+                        <text lines="1"/>
+                    </control-type>
+                </field>
+            </fields>
+            <layouts>
+                <layout name="Default" field-group="Default">
+                </layout>
+            </layouts>
+            <associations>
+            </associations>
+        </extension>
+    </extensions>
+    <static-defs table-prefix="EXT">
+    </static-defs>
+</customisation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="com.misys.tiplus2.software_bundle_registration.TIPLUS2_SDK_CPE_CONTAINER/ti2.10.1.2.GEN.5-sdk/Customisation"/>
+	<classpathentry kind="src" path="src/main/java"/>
+	<classpathentry kind="src" path="src/gen/java"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
